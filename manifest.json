@@ -1,6 +1,6 @@
 {
  "name": "Server UTN",
- "version": "2026.12.18-1300",
+ "version": "2026.12.18-1306",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "memoryMb": 6144,
@@ -25,8 +25,8 @@
  ],
  "configs": {
   "file": "configs.zip",
-  "sha1": "1fda0a938b89e16991702f0d422de2b3b149a900",
-  "size": 942887,
+  "sha1": "4d6cce43de3c115660fbbd197616be1c00c0874b",
+  "size": 946668,
   "extraFiles": [
    "mods/ruinedmode-1.0.0.jar",
    "shaderpacks/ComplementaryReimagined_r5.10.1.zip.txt",
