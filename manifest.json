@@ -1,6 +1,6 @@
 {
  "name": "Server UTN",
- "version": "2026.12.18-1249",
+ "version": "2026.12.18-1300",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "memoryMb": 6144,
@@ -25,10 +25,10 @@
  ],
  "configs": {
   "file": "configs.zip",
-  "sha1": "e640a951ba2e4ab686d77d58c22a12c5abfd02c7",
-  "size": 929239,
+  "sha1": "1fda0a938b89e16991702f0d422de2b3b149a900",
+  "size": 942887,
   "extraFiles": [
-   "resourcepacks/RuinedMC-aldeanos-vacas.zip",
+   "mods/ruinedmode-1.0.0.jar",
    "shaderpacks/ComplementaryReimagined_r5.10.1.zip.txt",
    "shaderpacks/Insanity-Shader-Universal-v1.650.zip.txt",
    "shaderpacks/Solas-Shader-V3.9.zip.txt"
