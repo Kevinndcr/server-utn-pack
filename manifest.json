@@ -1,6 +1,6 @@
 {
  "name": "Server UTN",
- "version": "2026.12.18-1306",
+ "version": "2026.12.19-0010",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "memoryMb": 6144,
@@ -25,7 +25,7 @@
  ],
  "configs": {
   "file": "configs.zip",
-  "sha1": "4d6cce43de3c115660fbbd197616be1c00c0874b",
+  "sha1": "c612c80de98a8f1149d60b7c53419145ec281dde",
   "size": 946668,
   "extraFiles": [
    "mods/ruinedmode-1.0.0.jar",
@@ -115,15 +115,6 @@
    "size": 244981,
    "name": "When Dungeons Arise - Seven Seas",
    "project": 953637
-  },
-  {
-   "dir": "mods",
-   "file": "Essential_1-5-3_neoforge_1-21-1.jar",
-   "url": "https://edge.forgecdn.net/files/10140/130/Essential_1-5-3_neoforge_1-21-1.jar",
-   "sha1": "5514529b137ac49aaa4fd10d26192a070f9a6b76",
-   "size": 52806852,
-   "name": "Essential Mod",
-   "project": 546670
   },
   {
    "dir": "mods",
