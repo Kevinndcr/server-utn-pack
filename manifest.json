@@ -1,6 +1,6 @@
 {
  "name": "Server UTN",
- "version": "2026.12.19-0010",
+ "version": "2026.12.19-0418",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "memoryMb": 6144,
@@ -25,10 +25,11 @@
  ],
  "configs": {
   "file": "configs.zip",
-  "sha1": "c612c80de98a8f1149d60b7c53419145ec281dde",
-  "size": 946668,
+  "sha1": "1358c0c20d4ca85174d85efaf25cd1ae2e17a00f",
+  "size": 37966858,
   "extraFiles": [
    "mods/ruinedmode-1.0.0.jar",
+   "mods/utnmenu-1.0.0.jar",
    "shaderpacks/ComplementaryReimagined_r5.10.1.zip.txt",
    "shaderpacks/Insanity-Shader-Universal-v1.650.zip.txt",
    "shaderpacks/Solas-Shader-V3.9.zip.txt"
