@@ -1,6 +1,6 @@
 {
  "name": "Server UTN",
- "version": "2026.12.19-0418",
+ "version": "2026.12.19-0419",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "memoryMb": 6144,
@@ -25,8 +25,8 @@
  ],
  "configs": {
   "file": "configs.zip",
-  "sha1": "1358c0c20d4ca85174d85efaf25cd1ae2e17a00f",
-  "size": 37966858,
+  "sha1": "2cc421120dcf3768d01d116cacadc5a7f691f5a7",
+  "size": 37966499,
   "extraFiles": [
    "mods/ruinedmode-1.0.0.jar",
    "mods/utnmenu-1.0.0.jar",
