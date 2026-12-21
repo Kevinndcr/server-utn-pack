@@ -1,6 +1,6 @@
 {
  "name": "Server UTN",
- "version": "2026.12.21-1122",
+ "version": "2026.12.21-1212",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "memoryMb": 6144,
@@ -62,6 +62,15 @@
    "size": 22338157,
    "name": "Biomes O' Plenty",
    "project": 220318
+  },
+  {
+   "dir": "mods",
+   "file": "Chunky-NeoForge-1.4.23.jar",
+   "url": "https://edge.forgecdn.net/files/6383/261/Chunky-NeoForge-1.4.23.jar",
+   "sha1": "ab0c74743a653020fe2dfc4986b43e893947f3e9",
+   "size": 340572,
+   "name": "Chunky (Forge/NeoForge)",
+   "project": 485681
   },
   {
    "dir": "mods",
