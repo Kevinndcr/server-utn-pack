@@ -1,12 +1,12 @@
 {
  "name": "Server UTN",
- "version": "2026.12.21-1214",
+ "version": "2026.12.21-1224",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "memoryMb": 6144,
  "server": {
   "name": "Server UTN",
-  "ip": ""
+  "ip": "massive-jade-bandicoot.shockbyte.gg:26382"
  },
  "season": {
   "name": "La Era de los Dragones",
