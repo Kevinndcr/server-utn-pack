@@ -1,6 +1,6 @@
 {
  "name": "Server UTN",
- "version": "2026.12.21-1433",
+ "version": "2026.12.21-1532",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "memoryMb": 6144,
@@ -25,8 +25,8 @@
  ],
  "configs": {
   "file": "configs.zip",
-  "sha1": "efbc115845f9fef1769e59efcd5049b13e8856d1",
-  "size": 45886987,
+  "sha1": "203da5ad8f19aae9b0d11f4ff73fd2e97ec6d47f",
+  "size": 45891336,
   "extraFiles": [
    "mods/ruinedmode-1.0.0.jar",
    "mods/utnmenu-1.0.0.jar",
@@ -665,6 +665,15 @@
    "size": 65086,
    "name": "Elytra Slot",
    "project": 317716
+  },
+  {
+   "dir": "mods",
+   "file": "ender_dragon_cutscene-1.0.jar",
+   "url": "https://edge.forgecdn.net/files/8776/183/ender_dragon_cutscene-1.0.jar",
+   "sha1": "cd036a02e45d81c7d044436111cf1585b660343b",
+   "size": 17488,
+   "name": "Ender Dragon Cutscene",
+   "project": 1675244
   },
   {
    "dir": "mods",
