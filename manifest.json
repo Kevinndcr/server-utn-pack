@@ -1,6 +1,6 @@
 {
  "name": "Server UTN",
- "version": "2026.12.21-1224",
+ "version": "2026.12.21-1333",
  "minecraft": "1.21.1",
  "neoforge": "21.1.268",
  "memoryMb": 6144,
@@ -956,6 +956,15 @@
   },
   {
    "dir": "mods",
+   "file": "lithostitched-1.8.1-neoforge-21.1.jar",
+   "url": "https://edge.forgecdn.net/files/9170/709/lithostitched-1.8.1-neoforge-21.1.jar",
+   "sha1": "88cdded5b617e19b4d2676948b5550699de23578",
+   "size": 1023751,
+   "name": "Lithostitched",
+   "project": 936015
+  },
+  {
+   "dir": "mods",
    "file": "lootr-neoforge-1.21.1-1.11.38.127.jar",
    "url": "https://edge.forgecdn.net/files/8968/561/lootr-neoforge-1.21.1-1.11.38.127.jar",
    "sha1": "7a305b581abd90e1a8b7c1bb5eb4511d2653aa58",
@@ -1169,6 +1178,15 @@
    "size": 3553006,
    "name": "Towns and Towers",
    "project": 626761
+  },
+  {
+   "dir": "mods",
+   "file": "tectonic-3.0.28-neoforge-21.1.jar",
+   "url": "https://edge.forgecdn.net/files/8855/43/tectonic-3.0.28-neoforge-21.1.jar",
+   "sha1": "db15156eec4320c2997c4dd4948119472de01224",
+   "size": 451757,
+   "name": "Tectonic",
+   "project": 686836
   },
   {
    "dir": "mods",
