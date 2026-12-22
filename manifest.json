@@ -25,8 +25,8 @@
  ],
  "configs": {
   "file": "configs.zip",
-  "sha1": "6c293f6953c0fdc302c3753d9d397065722d6693",
-  "size": 45891449,
+  "sha1": "b24d48d7bb881fbf8a637683620612301fb75574",
+  "size": 45891428,
   "extraFiles": [
    "mods/ruinedmode-1.0.0.jar",
    "mods/utnmenu-1.0.0.jar",
